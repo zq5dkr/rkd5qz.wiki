@@ -8,11 +8,11 @@
 ***
 
 # 它们的区别是什么
-　　首先引用一段话＂A cache is something that has been 'read' from the disk and stored for later use. A buffer is something that has yet to be 'written' to disk. ＂
-　　不难理解，被操作的对象都是＂数据＂。也就是说数据这东西有的时候被CPU从磁盘里拿出来（因为用户这会儿想要使用它），而有的时候被CPU写进磁盘里（比如把游戏进度保存起来）。
-　　那么翻译过来就是：
-　　＂Cache是数据被从磁盘中读出来的，等着被用＂
-　　＂Buffer是数据即将被写入磁盘，把数据完整地存起来＂
+> 首先引用一段话＂A cache is something that has been 'read' from the disk and stored for later use. A buffer is something that has yet to be 'written' to disk. ＂
+* 不难理解，被操作的对象都是＂数据＂。也就是说数据这东西有的时候被CPU从磁盘里拿出来（因为用户这会儿想要使用它），而有的时候被CPU写进磁盘里（比如把游戏进度保存起来）。
+* 那么翻译过来就是：
+1. ＂Cache是数据被从磁盘中读出来的，等着被用＂
+1. ＂Buffer是数据即将被写入磁盘，把数据完整地存起来＂
 
 ***
 
