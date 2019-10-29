@@ -3,6 +3,7 @@
 
 # Cache和Buffer的中文是什么
 ＂Cache＂被称为＂缓存＂
+
 ＂Buffer＂被称为＂缓冲＂
 
 ***
