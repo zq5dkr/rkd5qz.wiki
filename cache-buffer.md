@@ -1,5 +1,6 @@
-石墨收费太贵了：https://shimo.im/docs/HwQgG6gvHqk8pgdR/
 Read a lot is good：https://shimo.im/docx/CTXgdkjWT9r3VPth/
+
+石墨收费太贵了：https://shimo.im/docs/HwQgG6gvHqk8pgdR/
 
 > 本文基本上是摘要了网络上各位大神对cache、buffer的总结，由于是800年前保存在本地，所以也已经忘了出处了。感谢各位大神。
 > 本文对这2个概念的理解尚浅，如果愿意补充那就再好不过了。
